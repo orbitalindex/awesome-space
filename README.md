@@ -109,6 +109,7 @@ A curated list of space-related code, APIs, data, and other resources.
 * [RDFvocab](https://github.com/chronos-pramantha/RDFvocab) - A collection of linked data ontologies (semantically linked representations) that describe astronomical and space engineering concepts. Can be used to link popular data sets like [DBPedia](https://wiki.dbpedia.org).
 * [Resources and references on the topic of space exploration](https://space.meta.stackexchange.com/questions/249/resources-and-references-on-the-topic-of-space-exploration) - StackExchange list of books, manuals, courses, and more.
 * [Space Jargon Cheatsheet](https://github.com/LunCoSim/lunco-space-jargon) – list of space-related terms and jargon
+* [UpThereStats: Fly past, orbit or land](https://uptherestats.com/learn/to-the-moon) - Three real trips to the Moon, step by step. Artemis II flew past, Artemis I orbited and Apollo 11 landed. Dates link to the NASA page they come from. Free, in English and Spanish.
 
 ### Space Hackathons and Challenges
 
