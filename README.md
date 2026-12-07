@@ -295,6 +295,7 @@ A curated list of space-related code, APIs, data, and other resources.
 * [PyCubed](https://www.notion.so/PyCubed-4cbfac7e9b684852a2ab2193bd485c4d) - An Open-Source, Radiation-Tested CubeSat Framework Programmable Entirely in Python.
 * [Qubik](https://gitlab.com/librespacefoundation/qubik) - Open source software and hardware pocketqube satellite
 * [Radiation Test Database](http://radwg.web.cern.ch/content/radiation-test-database) - Radiation test results for many components.
+* [Resilios](https://resilios.com/) - Free directory of ~9,600 space products and ~5,000 space companies with outgassing (TML/CVCM), ESCC and flight-heritage data, plus buying guides and mission-sizing tools.
 * [SatSearch](http://satsearch.co), [CubeSatShop](https://www.cubesatshop.com/) - Search engines for satellite parts and their datasheets
 * [The AMSAT CubeSat Simulator Project](http://cubesatsim.org/) - a low cost satellite emulator that runs on solar panels and batteries, transmits UHF radio telemetry, has a 3D printed frame, and can be extended by additional sensors and modules.
 * [Vesper](https://vesperastro.com) - Vesper is a free spacecraft system design & analysis toolkit, and a spacecraft hardware library.
