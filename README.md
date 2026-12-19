@@ -158,6 +158,7 @@ A curated list of space-related code, APIs, data, and other resources.
 * [Copernicus Open Access Hub](https://scihub.copernicus.eu/) - The Copernicus Open Access Hub provides complete, free and open access to Sentinel-1, Sentinel-2, Sentinel-3 and Sentinel-5P user products.
 * [Earth on AWS](https://aws.amazon.com/earth)
 * [earthdata.nasa.gov](https://earthdata.nasa.gov/earth-observation-data) - Portal to NASA's Earth observation data
+* [EarthBrowser](https://earthbrowser.com/) - Interactive 3D globe with live weather radar, satellite lightning, hurricanes, earthquakes, wildfires, aurora forecasts, real-time CelesTrak satellite/ISS tracking, and Moon/Sun views.
 * [EOS Land Viewer](https://eos.com/products/landviewer/) - A free GIS database of the most widely used satellite images.
 * [ESA's Earth Online](https://earth.esa.int/eogateway/)
 * [ESA's GEOSS Portal](http://www.geoportal.org/) - Query for Earth imagery across a suite of space systems
