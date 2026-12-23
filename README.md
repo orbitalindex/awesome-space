@@ -187,6 +187,7 @@ A curated list of space-related code, APIs, data, and other resources.
 * [exostab](https://github.com/mimitoz62/exostab) - Hill spacing, angular momentum deficit and N-body (REBOUND/MEGNO) stability indicators for known multi-planet systems from the NASA Exoplanet Archive
 * [Kepler Confirmed Planets Information](https://archive.stsci.edu/kepler/published_planets/search.php)
 * [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/docs/data.html)
+* [NEB](https://github.com/SilasEigen/neb) - Open-source proof-of-work network whose miners train neural network classifiers on Kepler and TESS light curves and search faint TESS stars for eclipses
 * [Open Exoplanet Catalogue](http://www.openexoplanetcatalogue.com/) - an open source database of all discovered extrasolar planets
 * [The Extrasolar Planets Encyclopaedia](http://exoplanet.eu/)
 
