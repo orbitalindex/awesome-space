@@ -77,6 +77,7 @@ A curated list of space-related code, APIs, data, and other resources.
 * [Harmony of the Spheres](https://github.com/TheHappyKoala/Harmony-of-the-Spheres) - Newtonian gravity and space simulator that runs in your browser
 * [KStars](https://edu.kde.org/kstars/) - KStars is free, open source, cross-platform astronomy software. It provides many features, including a graphical simulation of the night sky, observing planner, a sky calendar tool, an FOV editor, and more.
 * [LeoLabs Visualization](https://platform.leolabs.space/visualization) - Low Earth Orbit Catalog Visualization.
+* [Mars Globe](https://tembrica.com/en/mars-globe) - Browser 3D globe of Mars built from MOLA elevation, the Viking color mosaic, Mars Odyssey gamma-ray chemistry and IAU names; click a point for its elevation, gravity, local solar time and season. The reference data and the checks against JPL Horizons are [archived on Zenodo](https://doi.org/10.5281/zenodo.25370372).
 * [Mars Now](https://mars.nasa.gov/explore/mars-now/) - This visualization shows the current location and communication activity of all operating landers, rovers and orbiters at Mars that transmit data to Earth via NASA’s Mars Relay Network.
 * [NASA Eyes](https://eyes.nasa.gov/) - Immersible apps to explore the Earth and solar system
 * [Orb Viewer](https://parsecsreach.com/orbviewer) - Visualization of all the asteroids in the MPC database.
