@@ -87,6 +87,7 @@ A curated list of space-related code, APIs, data, and other resources.
 * [Solar Wanderer](https://sw.icodestar.net) - A 1:1 real-time, browser-based solar system explorer using NASA JPL ephemerides. Seamless landing from orbit to walking on the surface, ray-marched atmospheres, and coverage out to the Oort Cloud. ([source](https://github.com/hyqzz/Solar-Wanderer))
 * [SpaceEngine](https://spaceengine.org) : Realistic universe simulator and planetarium. Old versions are [free](http://old.spaceengine.org/load/old_versions/4).
 * [Stellarium](http://stellarium.org/) - Open source planetarium for your computer
+* [Year in the Sky](https://year-in-the-sky.github.io/en/) - Open-source night-sky calendar for Northern Germany (Kiel), Iceland and Canada: meteor showers, eclipses, planets, ISS passes and aurora outlook, with sky charts and times computed for each location ([source](https://github.com/year-in-the-sky/ayear)).
 
 ### SDKs &amp; Software Development Tools
 
