@@ -60,6 +60,8 @@ A curated list of space-related code, APIs, data, and other resources.
 
 ### Astronomy Software
 
+* [fitspeek](https://github.com/RakTikoo/fitspeek) - Quick look inside FITS files, turning a folder of images into contact-sheet thumbnails with an index.
+
 #### Radio Astronomy
 
 * [VIRGO](https://github.com/0xCoto/VIRGO) - An open-source Spectrometer for Radio Astronomy
