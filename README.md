@@ -51,6 +51,7 @@ A curated list of space-related code, APIs, data, and other resources.
 
 ### Astronomy APIs
 
+* [Arcosmos](https://arcosmos.space/docs/guides) - One API for stars, exoplanets and Gaia sources, hosting data from SIMBAD, Gaia DR3 and DR4, the NASA Exoplanet Archive and several VizieR catalogs. Resolves names, runs cone, 3D and cross-match searches, and keeps each value's unit, uncertainty and source. Free tier with an API key, plus TypeScript and Python SDKs.
 * [AstroBin API](http://www.astrobin.com/help/api/) - AstroBin is an image hosting website specifically targeted to astrophotographers. Its API offers a basic set of RESTful endpoints. Currently the API is read-only, and  allows you to get data about images, and perform basic searches.
 * [astrometry.net](http://astrometry.net/) - "If you have astronomical imaging of the sky with celestial coordinates you do not know—or do not trust—then Astrometry.net is for you. Input an image and we'll give you back astrometric calibration meta-data, plus lists of known objects falling inside the field of view."
 * [CycleCalcs](https://www.cyclecalcs.com/api.html) - Free astronomy API for moon phase, sunrise and sunset, rise and set times, planet positions, eclipses and conjunctions from 1700 to 2200. No key needed on the free tier, and also available as an MCP server.
