@@ -145,6 +145,7 @@ A curated list of space-related code, APIs, data, and other resources.
 * [MAST](https://archive.stsci.edu/index.html) - A NASA-funded site that provides astronomical data archives focused on scientific data sets in the optical, ultraviolet, and near-IR.
 * [Orbit Sentinel](https://www.viventine.com/orbit-sentinel/) - Searchable database and API of 950K+ space regulatory filings from the FCC, ITU, UNOOSA, and FAA-AST, with an open-source MCP server for AI-assistant access.
 * [Small Satellite Information Search](https://s3vi.ndc.nasa.gov/) - NASA's federated search portal for small spacecraft parts, technologies and conference proceedings.
+* [SpaceJobs.Now Open Space Hiring Data](https://spacejobs.now/data) - Nightly-updated CC BY 4.0 dataset of open space and aerospace jobs, internships, and posted salary ranges read directly from 190+ launch, satellite, and spacecraft employers (also mirrored daily in [Summer2027-Space-Internships](https://github.com/spacejobsnow/Summer2027-Space-Internships)).
 
 ### Data Wrangling Tools
 
