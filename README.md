@@ -202,6 +202,7 @@ A curated list of space-related code, APIs, data, and other resources.
 
 * [Asterank](http://www.asterank.com/) - Asterank is a scientific and economic database of over 600,000 asteroids.
 * [astorbDB](https://asteroid.lowell.edu/) - A database of orbital elements and observed physical properties (when available) for all known minor planets in the Solar System.
+* [de440s-eclipse-2027](https://github.com/nderkowski/de440s-eclipse-2027) - Local contact times, totality, Sun altitude, path-edge distance and August cloud cover for 392 towns for the 2 August 2027 total solar eclipse, computed from JPL DE440s, with a Python lookup tool and a Skyfield cross-check (data CC BY 4.0, code MIT).
 * [IAU Minor Planet Center](https://minorplanetcenter.net/data) - Clearing house for observations of asteroids and other smaller solar system bodies
 * [LROC QuickMap](https://quickmap.lroc.asu.edu) - Quality 2D and 3D maps of the moon
 * [NASA's Planetary Data System](https://pds.jpl.nasa.gov/) - A long-term archive of digital data products returned from NASA's planetary missions
