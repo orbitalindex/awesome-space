@@ -62,6 +62,7 @@ A curated list of space-related code, APIs, data, and other resources.
 
 #### Radio Astronomy
 
+* [Cold Case SETI](https://coldcaseseti.org) - Re-checks the radio hits that Breakthrough Listen's Green Bank survey discarded, closing each only under a written rule with a measured error rate; open code, data and an interference atlas.
 * [VIRGO](https://github.com/0xCoto/VIRGO) - An open-source Spectrometer for Radio Astronomy
 
 #### Visualization
