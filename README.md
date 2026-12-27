@@ -94,6 +94,7 @@ A curated list of space-related code, APIs, data, and other resources.
 * [AstroKit](https://github.com/typpo/astrokit) - A web-based toolset for performing lightcurve photometry
 * [astrometry.net](http://astrometry.net/use.html) - Code and an API for generating astrometric calibration meta-data
 * [AstroPy](https://www.astropy.org) - Collection of software packages written in Python and designed for use in astronomy
+* [Astroquery](https://github.com/astropy/astroquery) - Python tools for querying astronomical databases and archives such as SIMBAD and VizieR
 * [Rebound](https://github.com/hannorein/rebound) - A multi-purpose N-body integrator
 * [Skyfield](https://rhodesmill.org/skyfield/) - Skyfield computes positions for the stars, planets, and satellites in orbit around the Earth.
 * [Spacekit.js](https://typpo.github.io/spacekit/) - An open-source library for building interactive Javascript- and WebGL-based space visualizations.
