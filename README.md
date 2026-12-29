@@ -355,6 +355,7 @@ A curated list of space-related code, APIs, data, and other resources.
 * [perturb](https://github.com/gunvirranu/perturb) - A modern C++ library for SGP4 orbit propagation of TLEs
 * [Predict](https://github.com/shupp/Predict) - PHP implementation of the SGP4 and SDP4 models for prediction, based on [Gpredict](http://gpredict.oz9aec.net/)
 * [python-sgp4](https://github.com/brandon-rhodes/python-sgp4) - Python implementation of most recent version of the SGP4 satellite tracking algorithm
+* [Sat-Impactcheck](https://bi-wooning.com/demo/data-check.html?lang=en) - Free browser-based check for TLE, 3LE and OMM files (JSON, CSV, XML, KVN). Shows for every object whether it fits a five-digit TLE, Alpha-5 and OMM. Files are read locally and not uploaded. No account needed.
 * [satellite.js](https://github.com/shashwatak/satellite-js) - A library to make satellite propagation via TLEs possible on the web. Provides the functions necessary for SGP4/SDP4 calculations, as callable javascript. Also provides functions for coordinate transforms.
 * [SatGuard](https://github.com/cesabici-bit/satguard) - Open-source satellite conjunction assessment pipeline with SGP4 propagation, collision probability (Foster/Chan/Alfano), CDM generation, and interactive 3D CesiumJS globe. Python, MIT licensed.
 * [SIMPLETON](https://github.com/Salad109/SIMPLETON) - All-vs-all conjunction screener inspired by and validated against CelesTrak SOCRATES. Scans the entire catalog in under 30 seconds on consumer hardware.
