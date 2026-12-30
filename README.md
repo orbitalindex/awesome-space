@@ -299,6 +299,7 @@ A curated list of space-related code, APIs, data, and other resources.
 * [SatSearch](http://satsearch.co), [CubeSatShop](https://www.cubesatshop.com/) - Search engines for satellite parts and their datasheets
 * [The AMSAT CubeSat Simulator Project](http://cubesatsim.org/) - a low cost satellite emulator that runs on solar panels and batteries, transmits UHF radio telemetry, has a 3D printed frame, and can be extended by additional sensors and modules.
 * [Vesper](https://vesperastro.com) - Vesper is a free spacecraft system design & analysis toolkit, and a spacecraft hardware library.
+* [whobuildsit](https://whobuildsit.com) - Free comparison tables of 1,700+ satellite and rocket parts from 330+ makers, with the source of every figure, published prices where makers show them, and an MCP server for AI assistants.
 
 #### GNSS Receivers
 
