@@ -172,6 +172,7 @@ A curated list of space-related code, APIs, data, and other resources.
 * [Moonshine](https://moonshineai.readthedocs.io) - Machine learning models pretrained on remote sensing data.
 * [NASA Land-Cover and Land-Use Change (LCLUC) Program](http://lcluc.umd.edu/content/data-initiatives)
 * [National Environmental Satellite Data and Information Service](https://www.nesdis.noaa.gov/) - Explore NOAA satellite maps and imagery in 2D and 3D.
+* [NIMBO Earth Online](https://nimbo.earth/earth-online/) - Compare monthly Sentinel-2 mosaics of land worldwide side by side or as a time-lapse in a browser. Interactive comparisons require a free account.
 * [NOAA Data Access Viewer](https://coast.noaa.gov/dataviewer/#/)
 * [Office for Coastal Management's Digital Coast](https://coast.noaa.gov/digitalcoast/data/)
 * [Planet API](https://developers.planet.com/docs/api/) - Programmatic support for searching, clipping, ordering, and viewing satellite imagery on a map. Currently offers a free plan with access to low-resolution imagery worldwide.
