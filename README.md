@@ -220,6 +220,7 @@ A curated list of space-related code, APIs, data, and other resources.
 
 ### Space News
 
+* [NomyHAPS](https://haps.nomyparts.com/) - Directory and news of stratospheric and high-altitude platforms and space vehicles.
 * [Spaceflight News API](https://spaceflightnewsapi.net/) - A free to use API with space-related news articles that application developers can use. As it is maintained by [The Space Devs](https://thespacedevs.com/), news and support are provided on their [Discord server](https://discord.gg/wxEGcWXbsD).
 
 ## Spacecraft
